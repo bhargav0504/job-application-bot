@@ -1,0 +1,40 @@
+# Credentials — never commit these
+.env
+.env.example
+
+# Your personal resume
+resume.pdf
+
+# Browser session data — contains login cookies
+browser_profile/
+
+# Application database
+jobs.db
+
+# Tailored resumes (generated files)
+tailored_resumes/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
